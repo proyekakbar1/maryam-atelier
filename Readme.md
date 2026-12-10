@@ -1,20 +1,16 @@
 Maryam Atelier
-Website Maryam Atelier.
+Website Maryam Atelier yang dibangun menggunakan HTML, CSS, dan JavaScript.
 
+Fitur
+Katalog produk
+Tampilan responsif
+Navigasi interaktif
+Integrasi aset dan data terstruktur
 Struktur Folder
-app/
-assets/
-data/
-engine/
-style/
-Menjalankan Project
-Buka file:
+app/ assets/ data/ engine/ style/
 
-index.html
+Menjalankan
+Buka file index.html menggunakan browser modern.
 
-menggunakan browser.
-
-Teknologi
-HTML
-CSS
-JavaScript
+Author
+proyekakbar1
