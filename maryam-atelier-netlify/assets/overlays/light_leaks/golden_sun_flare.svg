@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sun" cx="82%" cy="18%" r="68%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#FFB957" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#FF7F3F" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FF7F3F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0%" y1="18%" x2="100%" y2="26%">
+      <stop offset="0%" stop-color="#FFD480" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#FFE4A8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFF5D6" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#sun)"/>
+  <ellipse cx="780" cy="240" rx="520" ry="38" fill="url(#streak)"/>
+</svg>

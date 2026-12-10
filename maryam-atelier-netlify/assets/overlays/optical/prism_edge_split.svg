@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="prismL" x1="0%" y1="0%" x2="28%" y2="0%">
+      <stop offset="0%" stop-color="#FF5E99" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#5CE1E6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5CE1E6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="prismR" x1="100%" y1="0%" x2="72%" y2="0%">
+      <stop offset="0%" stop-color="#FFD166" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#C77DFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#C77DFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#prismL)"/>
+  <rect width="1200" height="1200" fill="url(#prismR)"/>
+</svg>

@@ -1,0 +1,485 @@
+{
+  "version": "1.2.0",
+  "chips": ["All", "Favorit", "Light Leaks", "Dust & Texture", "Frames", "Camera & Date", "Atmosphere", "Optical", "Event"],
+  "overlays": [
+    {
+      "id": "ov-warm-amber-leak",
+      "name": "Warm Amber Side Leak",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks"],
+      "type": "procedural-leak",
+      "swatch": ["#E59D4D", "#2E1C10"],
+      "params": { "variant": "amber-left", "opacity": 0.48 }
+    },
+    {
+      "id": "ov-golden-sun-flare",
+      "name": "Golden Sun Flare",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/light_leaks/golden_sun_flare.svg",
+      "swatch": ["#FFD78A", "#6D4119"],
+      "params": { "blendMode": "screen", "opacity": 0.78 }
+    },
+    {
+      "id": "ov-cinema-anamorphic",
+      "name": "Cinema Anamorphic Streak",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks", "Optical"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/light_leaks/cinema_anamorphic_streak.svg",
+      "swatch": ["#70D6FF", "#162636"],
+      "params": { "blendMode": "screen", "opacity": 0.75 }
+    },
+    {
+      "id": "ov-soft-rainbow-leak",
+      "name": "Soft Rainbow Leak",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks"],
+      "type": "procedural-leak",
+      "swatch": ["#F39BB2", "#7CE0D3"],
+      "params": { "variant": "rainbow", "opacity": 0.42 }
+    },
+    {
+      "id": "ov-vintage-red-burn",
+      "name": "Vintage Red Film Burn",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks"],
+      "type": "procedural-leak",
+      "swatch": ["#E54836", "#2A1210"],
+      "params": { "variant": "red-burn", "opacity": 0.55 }
+    },
+    {
+      "id": "ov-sunset-prism-leak",
+      "name": "Sunset Diagonal Prism",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/light_leaks/sunset_diagonal_leak.svg",
+      "swatch": ["#FF7E5F", "#FEB47B"],
+      "params": { "blendMode": "screen", "opacity": 0.72 }
+    },
+    {
+      "id": "ov-emerald-cinema-flare",
+      "name": "Emerald Cinema Flare",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks", "Optical"],
+      "type": "procedural-leak",
+      "swatch": ["#5CEBC0", "#143832"],
+      "params": { "variant": "emerald-flare", "opacity": 0.48 }
+    },
+    {
+      "id": "ov-soft-magenta-edge",
+      "name": "Soft Magenta Edge Leak",
+      "group": "Light Leaks",
+      "tags": ["All", "Light Leaks"],
+      "type": "procedural-leak",
+      "swatch": ["#F25CA8", "#3A1C4A"],
+      "params": { "variant": "magenta-edge", "opacity": 0.46 }
+    },
+    {
+      "id": "ov-fine-film-dust",
+      "name": "Fine Film Dust",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "procedural-dust",
+      "swatch": ["#6E6A63", "#1A1A1A"],
+      "params": { "variant": "fine-dust", "density": 0.4, "opacity": 0.58 }
+    },
+    {
+      "id": "ov-vintage-scratches",
+      "name": "Vintage Film Scratches",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "procedural-dust",
+      "swatch": ["#888279", "#242220"],
+      "params": { "variant": "scratches", "opacity": 0.65 }
+    },
+    {
+      "id": "ov-matte-paper-texture",
+      "name": "Matte Paper Texture",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/dust_textures/matte_paper_texture.svg",
+      "swatch": ["#EDE6D8", "#9D9383"],
+      "params": { "blendMode": "soft-light", "opacity": 0.85 }
+    },
+    {
+      "id": "ov-crumpled-poster-fold",
+      "name": "Crumpled Poster Fold",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/dust_textures/crumpled_poster_fold.svg",
+      "swatch": ["#D8D2C8", "#5A554E"],
+      "params": { "blendMode": "soft-light", "opacity": 0.8 }
+    },
+    {
+      "id": "ov-halftone-print-dots",
+      "name": "Halftone Print Dots",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "procedural-dust",
+      "swatch": ["#8A8884", "#242426"],
+      "params": { "variant": "halftone", "opacity": 0.7 }
+    },
+    {
+      "id": "ov-linen-canvas-weave",
+      "name": "Linen Canvas Weave",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/dust_textures/linen_canvas_weave.svg",
+      "swatch": ["#EBE3D5", "#8B8172"],
+      "params": { "blendMode": "soft-light", "opacity": 0.85 }
+    },
+    {
+      "id": "ov-vintage-film-fibers",
+      "name": "Vintage Film Fibers",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "procedural-dust",
+      "swatch": ["#CFC8BC", "#282623"],
+      "params": { "variant": "fibers", "opacity": 0.65 }
+    },
+    {
+      "id": "ov-grunge-dark-specks",
+      "name": "Grunge Dark Specks",
+      "group": "Dust & Texture",
+      "tags": ["All", "Dust & Texture"],
+      "type": "procedural-dust",
+      "swatch": ["#7A7670", "#161514"],
+      "params": { "variant": "dark-specks", "density": 0.45, "opacity": 0.6 }
+    },
+    {
+      "id": "ov-minimalist-white-border",
+      "name": "Minimalist White Border",
+      "group": "Frames",
+      "tags": ["All", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FFFFFF", "#D8D3CA"],
+      "params": { "style": "minimal-white", "borderRatio": 0.045 }
+    },
+    {
+      "id": "ov-polaroid-classic",
+      "name": "Polaroid Classic Frame",
+      "group": "Frames",
+      "tags": ["All", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FAF8F5", "#B88A44"],
+      "params": { "style": "polaroid", "caption": "Maryam Atelier" }
+    },
+    {
+      "id": "ov-35mm-film-strip",
+      "name": "35mm Film Strip",
+      "group": "Frames",
+      "tags": ["All", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#2A2A2E", "#121214"],
+      "params": { "style": "film-35mm" }
+    },
+    {
+      "id": "ov-vintage-slide-mount",
+      "name": "Vintage Slide Mount",
+      "group": "Frames",
+      "tags": ["All", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#ECE7DD", "#6E6A63"],
+      "params": { "style": "slide-mount" }
+    },
+    {
+      "id": "ov-rounded-modern-card",
+      "name": "Rounded Modern Card",
+      "group": "Frames",
+      "tags": ["All", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FAF8F5", "#B8A898"],
+      "params": { "style": "rounded-card" }
+    },
+    {
+      "id": "ov-gallery-museum-mat",
+      "name": "Gallery Museum Mat",
+      "group": "Frames",
+      "tags": ["All", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#F7F4EE", "#C5BFB4"],
+      "params": { "style": "gallery-mat" }
+    },
+    {
+      "id": "ov-cinema-letterbox",
+      "name": "Cinema 2.39:1 Letterbox",
+      "group": "Frames",
+      "tags": ["All", "Frames", "Optical"],
+      "type": "procedural-frame",
+      "swatch": ["#2A2A2E", "#0A0A0C"],
+      "params": { "style": "cinema-letterbox" }
+    },
+    {
+      "id": "ov-contact-sheet-strip",
+      "name": "Contact Sheet Double Border",
+      "group": "Frames",
+      "tags": ["All", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#E5B96F", "#161618"],
+      "params": { "style": "contact-sheet" }
+    },
+    {
+      "id": "ov-90s-date-stamp",
+      "name": "90s Orange Date Stamp",
+      "group": "Camera & Date",
+      "tags": ["All", "Camera & Date"],
+      "type": "procedural-datestamp",
+      "swatch": ["#FF7A28", "#1A1A1A"],
+      "params": { "color": "#FF7A28" }
+    },
+    {
+      "id": "ov-vhs-play-osd",
+      "name": "VHS Camcorder PLAY OSD",
+      "group": "Camera & Date",
+      "tags": ["All", "Camera & Date"],
+      "type": "procedural-hud",
+      "swatch": ["#586C84", "#181C24"],
+      "params": { "variant": "vhs-osd" }
+    },
+    {
+      "id": "ov-mirrorless-hud",
+      "name": "Mirrorless Viewfinder HUD",
+      "group": "Camera & Date",
+      "tags": ["All", "Camera & Date"],
+      "type": "procedural-hud",
+      "swatch": ["#58D68D", "#1E2226"],
+      "params": { "variant": "mirrorless" }
+    },
+    {
+      "id": "ov-super8-gate",
+      "name": "Super 8mm Film Gate",
+      "group": "Camera & Date",
+      "tags": ["All", "Camera & Date"],
+      "type": "procedural-hud",
+      "swatch": ["#363330", "#0D0D0F"],
+      "params": { "variant": "super8-gate" }
+    },
+    {
+      "id": "ov-rec-camcorder-hud",
+      "name": "REC Camcorder Timecode",
+      "group": "Camera & Date",
+      "tags": ["All", "Camera & Date"],
+      "type": "procedural-hud",
+      "swatch": ["#FF4D4D", "#1E2226"],
+      "params": { "variant": "rec-camcorder" }
+    },
+    {
+      "id": "ov-rangefinder-frame-lines",
+      "name": "Rangefinder Brightline HUD",
+      "group": "Camera & Date",
+      "tags": ["All", "Camera & Date"],
+      "type": "procedural-hud",
+      "swatch": ["#FFE6A0", "#222428"],
+      "params": { "variant": "rangefinder" }
+    },
+    {
+      "id": "ov-soft-bokeh-lights",
+      "name": "Soft Bokeh Lights",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/atmosphere/soft_bokeh_lights.svg",
+      "swatch": ["#FFE4A8", "#5E4323"],
+      "params": { "blendMode": "screen", "opacity": 0.85 }
+    },
+    {
+      "id": "ov-dreamy-mist-haze",
+      "name": "Dreamy Mist Haze",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/atmosphere/dreamy_mist_haze.svg",
+      "swatch": ["#F7F1E7", "#8B847B"],
+      "params": { "blendMode": "screen", "opacity": 0.72 }
+    },
+    {
+      "id": "ov-window-rain-droplets",
+      "name": "Window Rain Droplets",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere"],
+      "type": "procedural-atmosphere",
+      "swatch": ["#98B5CC", "#2A3A47"],
+      "params": { "variant": "rain-droplets" }
+    },
+    {
+      "id": "ov-starburst-sparkle",
+      "name": "Starburst Sparkle",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere"],
+      "type": "procedural-atmosphere",
+      "swatch": ["#FFF2C8", "#5E4E2E"],
+      "params": { "variant": "starburst" }
+    },
+    {
+      "id": "ov-floating-petals",
+      "name": "Floating Petals & Leaves",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/atmosphere/floating_petals.svg",
+      "swatch": ["#F8D8DC", "#738A68"],
+      "params": { "blendMode": "screen", "opacity": 0.88 }
+    },
+    {
+      "id": "ov-golden-dust-motes",
+      "name": "Golden Sun Dust Motes",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere", "Light Leaks"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/atmosphere/golden_dust_motes.svg",
+      "swatch": ["#FFF5D6", "#B88A44"],
+      "params": { "blendMode": "screen", "opacity": 0.85 }
+    },
+    {
+      "id": "ov-soft-snowfall",
+      "name": "Soft Winter Snowfall",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere"],
+      "type": "procedural-atmosphere",
+      "swatch": ["#FFFFFF", "#586A7D"],
+      "params": { "variant": "snowfall" }
+    },
+    {
+      "id": "ov-warm-candle-bokeh",
+      "name": "Warm Candlelight Bokeh",
+      "group": "Atmosphere",
+      "tags": ["All", "Atmosphere"],
+      "type": "procedural-atmosphere",
+      "swatch": ["#FFE09E", "#5A381C"],
+      "params": { "variant": "candle-bokeh" }
+    },
+    {
+      "id": "ov-prism-edge-split",
+      "name": "Prism Edge Split",
+      "group": "Optical",
+      "tags": ["All", "Optical"],
+      "type": "asset-blend",
+      "assetFile": "./assets/overlays/optical/prism_edge_split.svg",
+      "swatch": ["#FF5E99", "#5CE1E6"],
+      "params": { "blendMode": "screen", "opacity": 0.78 }
+    },
+    {
+      "id": "ov-frosted-rainy-glass",
+      "name": "Frosted Rainy Glass",
+      "group": "Optical",
+      "tags": ["All", "Optical"],
+      "type": "procedural-optical",
+      "swatch": ["#E8EEF2", "#6A7680"],
+      "params": { "variant": "frosted-glass" }
+    },
+    {
+      "id": "ov-soft-dark-vignette",
+      "name": "Soft Dark Vignette",
+      "group": "Optical",
+      "tags": ["All", "Optical", "Atmosphere"],
+      "type": "procedural-vignette",
+      "swatch": ["#4A4742", "#0E0E10"],
+      "params": { "strength": 0.54 }
+    },
+    {
+      "id": "ov-crt-scanlines",
+      "name": "CRT Retro Scanlines",
+      "group": "Optical",
+      "tags": ["All", "Optical"],
+      "type": "procedural-optical",
+      "swatch": ["#506468", "#101416"],
+      "params": { "variant": "crt-scanlines" }
+    },
+    {
+      "id": "ov-radial-soft-vignette",
+      "name": "Warm Cream Soft Vignette",
+      "group": "Optical",
+      "tags": ["All", "Optical", "Atmosphere"],
+      "type": "procedural-optical",
+      "swatch": ["#FAF2E4", "#C8B8A2"],
+      "params": { "variant": "cream-vignette" }
+    },
+    {
+      "id": "ov-anamorphic-oval-vignette",
+      "name": "Anamorphic Oval Vignette",
+      "group": "Optical",
+      "tags": ["All", "Optical"],
+      "type": "procedural-optical",
+      "swatch": ["#3C3A38", "#08080A"],
+      "params": { "variant": "oval-vignette" }
+    },
+    {
+      "id": "ov-wedding-ivory-frame",
+      "name": "Wedding Fine Art Ivory Frame",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FAF5EC", "#B88A44"],
+      "params": { "style": "wedding-ivory", "caption": "FINE ART COLLECTION" }
+    },
+    {
+      "id": "ov-wedding-editorial-card",
+      "name": "Wedding Editorial Card",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FFFFFF", "#B88A44"],
+      "params": { "style": "wedding-editorial", "caption": "EDITORIAL SERIES" }
+    },
+    {
+      "id": "ov-graduation-polaroid",
+      "name": "Graduation Memory Polaroid",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FBF9F5", "#4A4742"],
+      "params": { "style": "graduation-polaroid", "caption": "Class of Memories" }
+    },
+    {
+      "id": "ov-graduation-clean-frame",
+      "name": "Graduation Clean Frame",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FFFFFF", "#323236"],
+      "params": { "style": "graduation-clean", "caption": "GRADUATION DAY" }
+    },
+    {
+      "id": "ov-family-scrapbook",
+      "name": "Family Album Scrapbook Frame",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#F5EFE6", "#7D6853"],
+      "params": { "style": "family-scrapbook", "caption": "Warm Family Moments" }
+    },
+    {
+      "id": "ov-family-moment-card",
+      "name": "Family Moment Card",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FAF8F5", "#6E6A63"],
+      "params": { "style": "family-moment", "caption": "OUR STORY" }
+    },
+    {
+      "id": "ov-wedding-gold-foil",
+      "name": "Wedding Gold Foil Border",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#FBF6EC", "#B88A44"],
+      "params": { "style": "wedding-gold-foil", "caption": "THE WEDDING" }
+    },
+    {
+      "id": "ov-eid-ramadan-arch",
+      "name": "Atelier Crescent Gold Frame",
+      "group": "Event",
+      "tags": ["All", "Event", "Frames"],
+      "type": "procedural-frame",
+      "swatch": ["#E2C382", "#1B221E"],
+      "params": { "style": "atelier-arch", "caption": "CHERISHED MOMENTS" }
+    }
+  ]
+}

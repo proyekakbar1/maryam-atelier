@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="moteGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#FFD479" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFD479" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunWash" cx="75%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#FFE4A3" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFE4A3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#sunWash)"/>
+  <circle cx="240" cy="310" r="24" fill="url(#moteGlow)"/>
+  <circle cx="460" cy="190" r="14" fill="url(#moteGlow)"/>
+  <circle cx="720" cy="280" r="28" fill="url(#moteGlow)"/>
+  <circle cx="940" cy="420" r="18" fill="url(#moteGlow)"/>
+  <circle cx="330" cy="690" r="22" fill="url(#moteGlow)"/>
+  <circle cx="620" cy="840" r="16" fill="url(#moteGlow)"/>
+  <circle cx="890" cy="760" r="30" fill="url(#moteGlow)"/>
+  <circle cx="1040" cy="960" r="20" fill="url(#moteGlow)"/>
+  <circle cx="180" cy="920" r="15" fill="url(#moteGlow)"/>
+  <circle cx="530" cy="510" r="12" fill="url(#moteGlow)"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sunsetDiag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5E62" stop-opacity="0.72"/>
+      <stop offset="32%" stop-color="#FF9966" stop-opacity="0.48"/>
+      <stop offset="65%" stop-color="#FFD194" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFD194" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="prismCorner" cx="15%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#FFF2CC" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#FF7E5F" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FF7E5F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#sunsetDiag)"/>
+  <circle cx="180" cy="180" r="460" fill="url(#prismCorner)"/>
+</svg>

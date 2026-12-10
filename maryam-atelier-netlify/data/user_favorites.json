@@ -1,0 +1,4 @@
+{
+  "presets": ["basic-iphone-clean", "creative-kodak-portra-400"],
+  "overlays": ["ov-minimalist-white-border"]
+}

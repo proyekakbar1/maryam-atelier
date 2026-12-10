@@ -1,0 +1,475 @@
+/* ==========================================================================
+   Maryam Atelier — Stitch Theme Layer
+   Lapisan penyelarasan tampilan dengan design system "stitch_ui"
+   (Warm Editorial Terracotta · Soft Tactile Surfaces).
+   Dimuat SETELAH layout.css. Hanya menimpa tampilan — tidak mengubah hook/JS.
+   ========================================================================== */
+
+:root {
+  /* Token tambahan dari design system (Material-like) */
+  --surface-variant: #FADCD5;
+  --inverse-surface: #31302E;
+  --inverse-on-surface: #F3F0EC;
+  --shadow-sm: 0 1px 3px rgba(28, 28, 26, 0.1);
+}
+
+[data-theme="dark"] {
+  --surface-variant: #56423D;
+  --inverse-surface: #E5E2DE;
+  --inverse-on-surface: #31302E;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Utility tipografi mono (Source Code Pro) */
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* ---------------- TOP BAR ---------------- */
+.top-bar {
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.brand__sub {
+  font-family: var(--font-mono);
+  letter-spacing: 0.16em;
+  color: var(--text-secondary);
+}
+
+/* ---------------- BUTTONS (Soft Tactile Pill) ---------------- */
+.btn {
+  height: 36px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+}
+
+.btn--primary {
+  background: var(--accent-gold);
+  color: var(--text-on-accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--primary:not(:disabled):hover {
+  background: var(--accent-gold-hover);
+}
+
+.btn--outline {
+  background: var(--bg-elevated);
+  border-color: var(--border-hairline);
+  color: var(--text-primary);
+}
+
+.btn--outline:not(:disabled):hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.btn--ghost {
+  background: var(--bg-stage);
+  border-color: transparent;
+  color: var(--text-primary);
+}
+
+.btn--ghost:not(:disabled):hover {
+  background: var(--accent-gold-soft);
+  color: var(--accent-gold);
+}
+
+.btn--ghost.is-active {
+  background: var(--accent-gold-soft);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.btn--icon {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: var(--bg-elevated);
+  border-color: var(--border-hairline);
+  font-size: 16px;
+}
+
+.btn--sm {
+  height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+/* ---------------- CANVAS STAGE ---------------- */
+.canvas-stage {
+  background:
+    radial-gradient(120% 85% at 50% -20%, var(--stage-glow-a), transparent 62%),
+    var(--bg-subtle);
+}
+
+.preview-canvas {
+  border-radius: var(--radius-lg);
+  border-color: var(--border-hairline);
+}
+
+/* ---------------- DROPZONE HERO (2 Kolom) ---------------- */
+.dropzone {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.dropzone__card {
+  align-items: stretch;
+  text-align: left;
+  padding: 32px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.dropzone:hover .dropzone__card {
+  border-color: var(--accent-gold);
+  transform: none;
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.dropzone__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-variant);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
+
+.dropzone__badge .material-symbols-outlined {
+  font-size: 16px;
+  color: var(--accent-gold);
+}
+
+.dropzone__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  color: var(--text-primary);
+  text-wrap: balance;
+}
+
+.dropzone__desc {
+  margin: 0;
+  max-width: 46ch;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dropzone__cta {
+  justify-content: flex-start;
+  gap: 8px;
+  margin: 4px 0 0;
+}
+
+.dropzone__cta .btn {
+  height: 44px;
+  padding: 0 20px;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.trust-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trust-row .material-symbols-outlined {
+  font-size: 16px;
+  color: var(--accent-gold);
+}
+
+/* Kolom kanan hero */
+.hero-side {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-side__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.hero-side__head .mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent-gold);
+}
+
+.hero-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.hero-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.hero-card:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-2px);
+}
+
+.hero-card .material-symbols-outlined {
+  font-size: 22px;
+  color: var(--accent-gold);
+}
+
+.hero-card strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.hero-card span:last-child {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+@media (min-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 7fr 5fr;
+    gap: 40px;
+  }
+}
+
+/* ---------------- DOCK & TABS ---------------- */
+.studio-dock {
+  background: var(--bg-elevated);
+  border-top: 1px solid var(--border-hairline);
+}
+
+.tab-group__label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+}
+
+/* Grup tab sebagai pill-container (Material-like) */
+.tab-group {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-pill);
+  padding: 3px 6px 3px 12px;
+  gap: 4px;
+}
+
+.tab-divider {
+  background: var(--border-hairline);
+  width: 1px;
+  height: 20px;
+}
+
+.tab-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  border-radius: var(--radius-pill);
+}
+
+.tab-btn:hover {
+  color: var(--text-primary);
+  background: var(--bg-stage);
+}
+
+.tab-btn.is-active {
+  background: var(--bg-elevated);
+  color: var(--accent-gold);
+  border-color: var(--border-hairline);
+  box-shadow: var(--shadow-sm);
+  font-weight: 600;
+}
+
+/* ---------------- PRESET CARDS (Filmstrip) ---------------- */
+.preset-card {
+  background: var(--bg-elevated);
+  border-color: var(--border-hairline);
+  border-radius: var(--radius-md);
+}
+
+.preset-card:hover {
+  border-color: var(--accent-gold);
+}
+
+.preset-card.is-active {
+  background: var(--surface-variant);
+  border-color: var(--accent-gold);
+  box-shadow: 0 0 0 1px var(--accent-gold);
+}
+
+.preset-card__fav {
+  background: rgba(28, 28, 26, 0.3);
+}
+
+.preset-card__fav.is-fav {
+  color: #FFFFFF;
+  background: var(--accent-gold);
+}
+
+/* ---------------- BATCH RAIL ---------------- */
+.batch-rail {
+  background: var(--bg-elevated);
+  border-right: 1px solid var(--border-hairline);
+}
+
+.batch-item {
+  background: var(--bg-elevated);
+}
+
+.batch-item.is-active {
+  border-color: var(--accent-gold);
+  background: var(--surface-variant);
+}
+
+/* ---------------- SKIN / OVERLAY / RAPI TOOL CARDS ---------------- */
+.skin-tone-card {
+  background: var(--bg-subtle);
+  border-radius: var(--radius-lg);
+}
+
+.skin-tone-card:hover {
+  border-color: var(--accent-gold);
+}
+
+.skin-tone-card.is-active {
+  border-color: var(--accent-gold);
+  background: var(--surface-variant);
+}
+
+.skin-control,
+.rapi-control {
+  background: var(--bg-subtle);
+  border-radius: var(--radius-md);
+}
+
+.skin-pill {
+  background: var(--bg-elevated);
+  border-color: var(--border-hairline);
+  color: var(--text-secondary);
+}
+
+.skin-pill:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.skin-pill.is-active {
+  background: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: var(--text-on-accent);
+}
+
+.rapi-cta {
+  background: var(--accent-gold);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.rapi-cta:hover {
+  background: var(--accent-gold-hover);
+}
+
+.rapi-cta--secondary {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border-color: var(--border-hairline);
+}
+
+.rapi-cta--secondary:hover {
+  background: var(--bg-subtle);
+}
+
+.rapi-cta--secondary.is-active {
+  background: var(--surface-variant);
+  border-color: var(--accent-gold);
+  box-shadow: inset 0 0 0 1px var(--accent-gold);
+}
+
+/* ---------------- EXPORT MODAL ---------------- */
+.export-sheet {
+  border-radius: var(--radius-lg);
+}
+
+.quality-card {
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+}
+
+.quality-card:hover {
+  border-color: var(--accent-gold);
+}
+
+.quality-card.is-active {
+  border-color: var(--accent-gold);
+  background: var(--surface-variant);
+}
+
+/* ---------------- HUD / TOAST ---------------- */
+.canvas-hud__pill {
+  background: rgba(49, 48, 46, 0.78);
+}
+
+.canvas-hud__pill--action {
+  background: rgba(136, 45, 21, 0.9);
+}
+
+.toast {
+  background: var(--inverse-surface);
+  color: var(--inverse-on-surface);
+}

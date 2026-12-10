@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Maryam Atelier — Studio Filter Foto 1-Klik</title>
+
+  <!-- SEO & Deskripsi -->
+  <meta
+    name="description"
+    content="Maryam Atelier — studio filter foto 1-klik di browser. Rapikan pose, kulit, dan warna secara instan dan natural. Tanpa instalasi, tanpa ribet."
+  />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FCF9F5" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#131311" media="(prefers-color-scheme: dark)" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Maryam Atelier — Studio Filter Foto 1-Klik" />
+  <meta
+    property="og:description"
+    content="Studio filter foto 1-klik: rapikan pose, kulit, dan warna secara instan & natural, langsung di browser."
+  />
+  <meta
+    property="og:image"
+    content="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=elegant%20female%20portrait%20editorial%20photography%2C%20warm%20terracotta%20soft%20luxury%20filter%2C%20natural%20skin%2C%20studio%20lighting%2C%20minimal%20background&image_size=landscape_16_9"
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maryam Atelier — Studio Filter Foto 1-Klik" />
+  <meta
+    name="twitter:description"
+    content="Studio filter foto 1-klik: rapikan pose, kulit, dan warna secara instan & natural, langsung di browser."
+  />
+
+  <!-- Favicon (inline SVG monogram, tanpa file eksternal) -->
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2032%2032%22%3E%3Crect%20width=%2232%22%20height=%2232%22%20rx=%228%22%20fill=%22%23FCF9F5%22/%3E%3Ctext%20x=%2216%22%20y=%2222%22%20font-family=%22Georgia,serif%22%20font-size=%2218%22%20font-weight=%22600%22%20text-anchor=%22middle%22%20fill=%22%23882D15%22%3EM%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2032%2032%22%3E%3Crect%20width=%2232%22%20height=%2232%22%20rx=%228%22%20fill=%22%23FCF9F5%22/%3E%3Ctext%20x=%2216%22%20y=%2222%22%20font-family=%22Georgia,serif%22%20font-size=%2218%22%20font-weight=%22600%22%20text-anchor=%22middle%22%20fill=%22%23882D15%22%3EM%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind (CDN, tanpa build step) — token desain dari stitch_ui -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      darkMode: ['selector', '[data-theme="dark"]'],
+      theme: {
+        extend: {
+          colors: {
+            'light-primary': '#882D15',
+            'light-on-primary': '#FFFFFF',
+            'light-secondary': '#446557',
+            'light-surface': '#FCF9F5',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F6F3EF',
+            'light-surface-container': '#F0EDE9',
+            'light-on-surface': '#1C1C1A',
+            'light-on-surface-variant': '#56423D',
+            'light-outline-variant': '#DDC0B9',
+            'dark-primary': '#FFB4A2',
+            'dark-on-primary': '#611200',
+            'dark-secondary': '#ABCEBE',
+            'dark-surface': '#131311',
+            'dark-surface-container-lowest': '#0E0E0C',
+            'dark-surface-container-low': '#1C1C1A',
+            'dark-surface-container': '#20201E',
+            'dark-on-surface': '#E5E2DE',
+            'dark-on-surface-variant': '#DDC0B9',
+            'dark-outline-variant': '#56423D',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            headline: ['"Playfair Display"', 'serif'],
+            body: ['"Poppins"', 'sans-serif'],
+            label: ['"Poppins"', 'sans-serif'],
+            mono: ['"Source Code Pro"', 'monospace'],
+          },
+          borderRadius: { sm: '6px', DEFAULT: '10px', md: '12px', lg: '16px', xl: '24px' },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="style/theme-luxury.css?v=16" />
+  <link rel="stylesheet" href="style/layout.css?v=16" />
+  <link rel="stylesheet" href="style/stitch-theme.css?v=16" />
+
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .brand__mark--img {
+      background: none;
+      border: none;
+      padding: 0;
+      overflow: hidden;
+    }
+    .brand__mark--img img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .btn .material-symbols-outlined {
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <noscript>
+    <div class="noscript-notice" role="alert">
+      <span class="noscript-notice__mark" aria-hidden="true">M</span>
+      <h1 class="noscript-notice__title">JavaScript Diperlukan</h1>
+      <p class="noscript-notice__desc">
+        Maryam Atelier berjalan sepenuhnya di browser tanpa server. Aktifkan JavaScript
+        untuk mulai merapikan dan memberi filter pada foto Anda.
+      </p>
+    </div>
+  </noscript>
+
+  <div class="atelier-shell">
+    <!-- 1. TOP BAR MINIMALIS -->
+    <header class="top-bar" role="banner">
+      <div class="top-bar__left">
+        <div class="brand" aria-label="Maryam Atelier">
+          <span class="brand__mark brand__mark--img" aria-hidden="true">
+            <img
+              src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj4KICA8Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2MCIgZmlsbD0iI0ZDRjlGNSIgc3Ryb2tlPSIjODgyRDE1IiBzdHJva2Utd2lkdGg9IjQiLz4KICA8Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI0OSIgc3Ryb2tlPSIjNEE2QjVEIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1vcGFjaXR5PSIwLjciLz4KICA8cGF0aCBkPSJNNjQgMTVDNzYgMjggODQgNDIgODYgNTgiIHN0cm9rZT0iIzRBNkI1RCIgc3Ryb2tlLXdpZHRoPSIxLjc1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1vcGFjaXR5PSIwLjYiLz4KICA8cGF0aCBkPSJNMTEzIDY0QzEwMCA3NiA4NiA4NCA3MCA4NiIgc3Ryb2tlPSIjNEE2QjVEIiBzdHJva2Utd2lkdGg9IjEuNzUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLW9wYWNpdHk9IjAuNiIvPgogIDxwYXRoIGQ9Ik02NCAxMTNDNTIgMTAwIDQ0IDg2IDQyIDcwIiBzdHJva2U9IiM0QTZCNUQiIHN0cm9rZS13aWR0aD0iMS43NSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utb3BhY2l0eT0iMC42Ii8+CiAgPHBhdGggZD0iTTE1IDY0QzI4IDUyIDQyIDQ0IDU4IDQyIiBzdHJva2U9IiM0QTZCNUQiIHN0cm9rZS13aWR0aD0iMS43NSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utb3BhY2l0eT0iMC42Ii8+CiAgPHBhdGggZD0iTTM2IDg2VjQ0SDQ0LjVMNjQgNzMuNUw4My41IDQ0SDkyVjg2SDg0LjVWNTYuNUw2NyA4Mi41SDYxTDQzLjUgNTYuNVY4NkgzNloiIGZpbGw9IiM4ODJEMTUiLz4KICA8cGF0aCBkPSJNOTIgMzFMOTQuNSAzNy41TDEwMSA0MEw5NC41IDQyLjVMOTIgNDlMODkuNSA0Mi41TDgzIDQwTDg5LjUgMzcuNUw5MiAzMVoiIGZpbGw9IiM0QTZCNUQiLz4KPC9zdmc+Cg=="
+              alt=""
+            />
+          </span>
+          <div class="brand__text">
+            <span class="brand__name">Maryam Atelier</span>
+            <span class="brand__sub">1-Click Photo Studio</span>
+          </div>
+        </div>
+
+        <div class="top-bar__actions">
+          <button type="button" id="btn-change-photo" class="btn btn--outline" title="Pilih satu atau banyak foto sekaligus">
+            <span class="material-symbols-outlined" style="color: var(--accent-gold)" aria-hidden="true">add_photo_alternate</span>
+            <span>Foto</span>
+          </button>
+
+          <button type="button" id="btn-import-folder" class="btn btn--outline" title="Impor seluruh foto dari satu folder">
+            <span class="material-symbols-outlined" aria-hidden="true">folder_open</span>
+            <span>Folder</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-toggle-batch"
+            class="btn btn--ghost is-hidden"
+            aria-expanded="true"
+            title="Tampilkan atau sembunyikan daftar galeri foto"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">photo_library</span>
+            <span>Galeri</span>
+            <span class="tab-count" id="batch-count-badge">0</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-auto-fix"
+            class="btn btn--ghost"
+            aria-pressed="false"
+            disabled
+            title="Netralisasi cahaya dan warna otomatis 1-klik (Shortcut: A)"
+          >
+            <span class="btn__dot" aria-hidden="true"></span>
+            <span>Auto Fix</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-last-look"
+            class="btn btn--ghost"
+            disabled
+            title="Terapkan setelan filter & overlay terakhir (untuk batch event)"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">history</span>
+            <span>Terakhir</span>
+          </button>
+
+          <button type="button" id="btn-reset" class="btn btn--ghost" disabled title="Kembalikan ke foto asli (Shortcut: R)">
+            <span class="material-symbols-outlined" aria-hidden="true">restart_alt</span>
+            <span>Reset</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="top-bar__right">
+        <button
+          type="button"
+          id="btn-theme-toggle"
+          class="btn btn--icon"
+          aria-label="Ubah tema terang atau gelap"
+          title="Ubah Tema"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">contrast</span>
+        </button>
+
+        <button
+          type="button"
+          id="btn-compare"
+          class="btn btn--outline"
+          aria-pressed="false"
+          disabled
+          title="Buka garis pembanding sebelum ⇄ sesudah (tahan Spasi untuk mengintip asli)"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">compare</span>
+          <span>Bandingkan</span>
+        </button>
+
+        <button type="button" id="btn-export-open" class="btn btn--primary" disabled>
+          <span class="material-symbols-outlined" aria-hidden="true">download_done</span>
+          <span>Simpan &amp; Kirim</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Input file & folder tersembunyi -->
+    <input
+      type="file"
+      id="file-input"
+      accept="image/jpeg,image/png,image/webp,image/heic,image/heif,image/*"
+      multiple
+      hidden
+    />
+    <input
+      type="file"
+      id="folder-input"
+      webkitdirectory
+      directory
+      multiple
+      hidden
+    />
+
+    <!-- 2. WORKSPACE BODY: GALERI BATCH (OPSIONAL) + CANVAS STAGE -->
+    <div class="workspace-body">
+      <aside class="batch-rail is-hidden" id="batch-rail" aria-label="Galeri Multi-Foto dan Folder">
+        <div class="batch-rail__header">
+          <div class="batch-rail__title-wrap">
+            <span class="batch-rail__eyebrow" id="batch-folder-title">GALERI SESI</span>
+            <strong class="batch-rail__count" id="batch-rail-count">0 Foto</strong>
+          </div>
+          <div class="batch-rail__nav">
+            <button type="button" id="btn-batch-prev" class="btn btn--icon btn--sm" title="Foto sebelumnya (Panah Kiri)" aria-label="Foto sebelumnya">‹</button>
+            <button type="button" id="btn-batch-next" class="btn btn--icon btn--sm" title="Foto berikutnya (Panah Kanan)" aria-label="Foto berikutnya">›</button>
+            <button type="button" id="btn-batch-collapse" class="btn btn--icon btn--sm" title="Tutup panel galeri" aria-label="Tutup panel galeri">✕</button>
+          </div>
+        </div>
+
+        <select id="batch-folder-filter" class="batch-folder-select is-hidden" aria-label="Filter subfolder"></select>
+
+        <div class="batch-rail__actions">
+          <button
+            type="button"
+            id="btn-sync-all"
+            class="btn btn--outline btn--sm"
+            title="Salin Auto Fix, Kulit, Preset & Overlay foto ini ke semua foto di galeri"
+          >
+            ✦ Terapkan ke Semua
+          </button>
+          <button
+            type="button"
+            id="btn-batch-clear"
+            class="btn btn--ghost btn--sm"
+            title="Kosongkan galeri foto"
+          >
+            Kosongkan
+          </button>
+        </div>
+
+        <div class="batch-list" id="batch-list" role="listbox" aria-label="Daftar foto dalam sesi"></div>
+      </aside>
+
+      <!-- Pemisah geser: atur lebar Galeri Sesi -->
+      <div
+        class="splitter splitter--rail is-hidden"
+        id="splitter-rail"
+        role="separator"
+        aria-orientation="vertical"
+        aria-label="Geser untuk mengubah lebar galeri"
+        tabindex="0"
+      ></div>
+
+      <main class="canvas-stage" id="canvas-stage">
+        <!-- State Kosong / Drag & Drop -->
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Unggah atau seret foto maupun folder ke sini">
+          <div class="dropzone__card">
+            <div class="hero-grid">
+              <!-- Kolom kiri: copy editorial + aksi unggah -->
+              <div class="hero-copy">
+                <span class="dropzone__badge">
+                  <span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>
+                  <span>EDITORIAL &amp; INSTANT CRAFT</span>
+                </span>
+                <h1 class="dropzone__title">Sentuhan Studio dalam Satu Klik</h1>
+                <p class="dropzone__desc">
+                  Seret satu foto, banyak foto, atau seluruh folder ke sini. Warna kulit tetap alami dan glowing,
+                  tanpa slider teknis yang rumit.
+                </p>
+                <div class="dropzone__cta">
+                  <button type="button" id="btn-drop-files" class="btn btn--primary">
+                    <span class="material-symbols-outlined" aria-hidden="true">photo_library</span>
+                    <span>Pilih Foto (Bisa Banyak)</span>
+                  </button>
+                  <button type="button" id="btn-drop-folder" class="btn btn--outline">
+                    <span class="material-symbols-outlined" aria-hidden="true">drive_folder_upload</span>
+                    <span>Pilih Folder</span>
+                  </button>
+                  <button type="button" id="btn-sample-photo" class="btn btn--ghost">
+                    <span class="material-symbols-outlined" aria-hidden="true">play_circle</span>
+                    <span>Coba Foto Sampel</span>
+                  </button>
+                </div>
+                <div class="trust-row">
+                  <span>
+                    <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                    Proses lokal di perangkat Anda
+                  </span>
+                  <span class="mono">JPG · PNG · WebP · HEIC · Batch Folder</span>
+                </div>
+              </div>
+
+              <!-- Kolom kanan: kekuatan studio dalam 1 klik -->
+              <div class="hero-side">
+                <div class="hero-side__head">
+                  <span>Semua dalam satu studio</span>
+                  <span class="mono">3 ALAT</span>
+                </div>
+                <div class="hero-cards">
+                  <div class="hero-card">
+                    <span class="material-symbols-outlined" aria-hidden="true">face_retouching_natural</span>
+                    <strong>Skin Studio</strong>
+                    <span>Kulit halus &amp; cerah natural — kain tetap aman</span>
+                  </div>
+                  <div class="hero-card">
+                    <span class="material-symbols-outlined" aria-hidden="true">photo_filter</span>
+                    <strong>Filter 3D LUT</strong>
+                    <span>Warna editorial sinematik secara instan</span>
+                  </div>
+                  <div class="hero-card">
+                    <span class="material-symbols-outlined" aria-hidden="true">straighten</span>
+                    <strong>Rapi &amp; Pose</strong>
+                    <span>Waterpass &amp; rapikan tepi cukup 1 klik</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pratinjau Kanvas Aktif -->
+        <div class="preview-wrapper is-hidden" id="preview-wrapper">
+          <button
+            type="button"
+            id="btn-canvas-prev"
+            class="canvas-nav-btn canvas-nav-btn--prev is-hidden"
+            title="Foto sebelumnya (←)"
+            aria-label="Foto sebelumnya"
+          >
+            ‹
+          </button>
+
+          <canvas id="preview-canvas" class="preview-canvas" aria-label="Pratinjau foto hasil edit"></canvas>
+
+          <canvas
+            id="compare-canvas"
+            class="preview-canvas preview-canvas--compare is-hidden"
+            aria-hidden="true"
+          ></canvas>
+
+          <div
+            class="compare-handle is-hidden"
+            id="compare-handle"
+            role="slider"
+            tabindex="0"
+            aria-label="Geser garis untuk membandingkan sebelum dan sesudah"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="50"
+          >
+            <span class="compare-handle__grip" aria-hidden="true">⇄</span>
+          </div>
+
+          <button
+            type="button"
+            id="btn-canvas-next"
+            class="canvas-nav-btn canvas-nav-btn--next is-hidden"
+            title="Foto berikutnya (→)"
+            aria-label="Foto berikutnya"
+          >
+            ›
+          </button>
+
+          <!-- Badge Status Ringkas & Kontrol Cepat Kanvas -->
+          <div class="canvas-hud">
+            <div class="canvas-hud__pill is-hidden" id="hud-photo-counter">1 / 1</div>
+            <div class="canvas-hud__pill is-hidden" id="hud-compare-badge">Foto Asli</div>
+            <div class="canvas-hud__pill" id="hud-active-look">Foto Asli</div>
+            <button
+              type="button"
+              class="canvas-hud__pill canvas-hud__pill--action is-hidden"
+              id="hud-overlay-clear"
+              title="Lepas semua overlay aktif"
+            >
+              × Lepas Overlay
+            </button>
+          </div>
+
+          <button
+            type="button"
+            id="btn-canvas-compare"
+            class="canvas-quick-compare"
+            aria-pressed="false"
+            title="Bandingkan sebelum ⇄ sesudah (garis geser)"
+            aria-label="Bandingkan sebelum dan sesudah dengan garis geser"
+          >
+            ⇄
+          </button>
+
+          <!-- Kontrol Zoom & Navigasi Pratinjau -->
+          <div class="zoom-controls" id="zoom-controls" role="toolbar" aria-label="Kontrol perbesaran pratinjau">
+            <button
+              type="button"
+              id="btn-zoom-out"
+              class="zoom-btn"
+              title="Perkecil tampilan (Shortcut: -)"
+              aria-label="Perkecil tampilan"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">zoom_out</span>
+            </button>
+            <button
+              type="button"
+              id="btn-zoom-reset"
+              class="zoom-btn zoom-btn--label"
+              title="Klik untuk muat layar (fit). Gulir untuk perbesar."
+              aria-label="Tingkat perbesaran saat ini, klik untuk menyesuaikan ke layar"
+            >
+              <span id="zoom-percent">100%</span>
+            </button>
+            <button
+              type="button"
+              id="btn-zoom-in"
+              class="zoom-btn"
+              title="Perbesar tampilan (Shortcut: +)"
+              aria-label="Perbesar tampilan"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">zoom_in</span>
+            </button>
+            <span class="zoom-controls__sep" aria-hidden="true"></span>
+            <button
+              type="button"
+              id="btn-zoom-actual"
+              class="zoom-btn"
+              title="Ukuran asli 1:1 (Shortcut: 1)"
+              aria-label="Tampilkan ukuran asli piksel"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">image</span>
+            </button>
+            <button
+              type="button"
+              id="btn-zoom-fit"
+              class="zoom-btn"
+              title="Sesuaikan ke layar (Shortcut: 0)"
+              aria-label="Sesuaikan gambar ke layar"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">fit_screen</span>
+            </button>
+            <button
+              type="button"
+              id="btn-fullscreen"
+              class="zoom-btn"
+              title="Layar penuh (Shortcut: F)"
+              aria-label="Buka pratinjau layar penuh"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">fullscreen</span>
+            </button>
+          </div>
+
+          <!-- Indikator Titik Fokus Lensa (Bokeh / Depth of Field) -->
+          <div class="lens-focus-ring is-hidden" id="lens-focus-ring" aria-hidden="true">
+            <span class="lens-focus-ring__label">Fokus</span>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Pemisah geser: atur tinggi panel alat -->
+    <div
+      class="splitter splitter--dock"
+      id="splitter-dock"
+      role="separator"
+      aria-orientation="horizontal"
+      aria-label="Geser untuk mengubah tinggi panel alat"
+      tabindex="0"
+    ></div>
+
+    <!-- 3 & 4. PANEL KATEGORI INDEPENDEN + STRIP PRESET/OVERLAY -->
+    <section class="studio-dock" aria-label="Koleksi Filter dan Overlay">
+      <div class="dock-header">
+        <!-- 5 Tab Kategori Independen -->
+        <nav class="category-tabs" role="tablist" aria-label="Efek dan Alat Foto">
+          <div class="tab-group" role="presentation">
+            <span class="tab-group__label" aria-hidden="true">Efek</span>
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="basic">
+              Basic
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="creative">
+              Creative
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="experiment">
+              Experiment
+            </button>
+          </div>
+          <span class="tab-divider" aria-hidden="true"></span>
+          <div class="tab-group" role="presentation">
+            <span class="tab-group__label" aria-hidden="true">Alat</span>
+            <button type="button" class="tab-btn tab-btn--skin" role="tab" aria-selected="false" data-tab="skin">
+              Kulit
+              <span class="tab-badge is-hidden" id="skin-active-dot" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="tab-btn tab-btn--overlay" role="tab" aria-selected="false" data-tab="overlay">
+              Overlay
+              <span class="tab-count is-hidden" id="overlay-active-count" aria-hidden="true">0</span>
+              <span class="tab-badge is-hidden" id="overlay-active-dot" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="tab-btn tab-btn--rapi" role="tab" aria-selected="false" data-tab="rapi" title="Waterpass & Auto Crop: luruskan & rapikan tepi foto otomatis">
+              Rapi
+              <span class="tab-badge is-hidden" id="rapi-active-dot" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="tab-btn tab-btn--lens" role="tab" aria-selected="false" data-tab="lens" title="Lensa DSLR: buat latar belakang blur (bokeh) & atur depth of field">
+              Lensa
+              <span class="tab-badge is-hidden" id="lens-active-dot" aria-hidden="true"></span>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Quick Filter Chips -->
+        <div class="filter-chips" id="filter-chips" role="group" aria-label="Filter Cepat"></div>
+      </div>
+
+      <!-- Bar Layer Overlay Aktif (Multi-Overlay Lepas Pasang) -->
+      <div class="active-overlay-bar is-hidden" id="active-overlay-bar" aria-label="Overlay terpasang">
+        <span class="active-overlay-bar__label" id="active-overlay-label">Terpasang (0):</span>
+        <div class="active-overlay-bar__list" id="active-overlay-list"></div>
+        <button type="button" class="chip-btn active-overlay-bar__clear" id="btn-overlay-clear-all">
+          × Lepas Semua
+        </button>
+      </div>
+
+      <!-- 4. Horizontal Preset & Overlay Strip -->
+      <div class="preset-strip-wrap" id="preset-strip-wrap">
+        <button
+          type="button"
+          id="btn-strip-prev"
+          class="strip-nav-btn strip-nav-btn--prev is-hidden"
+          aria-label="Geser pilihan ke kiri"
+        >
+          ‹
+        </button>
+        <div class="preset-strip" id="preset-strip" role="listbox" aria-label="Pilihan Preset"></div>
+        <button
+          type="button"
+          id="btn-strip-next"
+          class="strip-nav-btn strip-nav-btn--next is-hidden"
+          aria-label="Geser pilihan ke kanan"
+        >
+          ›
+        </button>
+      </div>
+
+      <!-- 5. Panel Khusus Skin Studio (Fokus Kulit Wajah, Tangan & Kaki) -->
+      <div class="skin-panel is-hidden" id="skin-panel" aria-label="Pengaturan Khusus Kulit">
+        <div class="skin-panel__top">
+          <div class="skin-panel__badge">
+            <span class="skin-panel__dot" aria-hidden="true"></span>
+            <span>Fokus Kulit (Wajah, Tangan, Kaki) · Kain &amp; Benda Sekitar Terlindungi</span>
+          </div>
+          <div class="skin-panel__actions">
+            <button
+              type="button"
+              id="btn-skin-mask-preview"
+              class="chip-btn"
+              aria-pressed="false"
+              title="Sorot area kulit yang terdeteksi agar yakin pakaian & benda sekitar tidak terpengaruh"
+            >
+              👁 Cek Area Kulit
+            </button>
+            <button type="button" id="btn-skin-reset" class="chip-btn" title="Kembalikan pengaturan kulit ke asli">
+              ↺ Reset Kulit
+            </button>
+          </div>
+        </div>
+
+        <div class="rapi-cta-row skin-pose-row">
+          <button
+            type="button"
+            id="btn-pose-align"
+            class="rapi-cta"
+            aria-pressed="false"
+            title="Otomatis menegakkan & membingkai wajah dan tangan agar tampak rapi. Hanya memutar & menggeser bingkai — bentuk wajah tetap utuh, tanpa perubahan sedikit pun."
+          >
+            <span class="rapi-cta__icon" aria-hidden="true">✦</span>
+            <span class="rapi-cta__label">Rapikan Pose (Wajah &amp; Tangan)</span>
+            <span class="rapi-cta__hint">Tegakkan &amp; pusatkan secara natural — struktur wajah tak berubah</span>
+          </button>
+          <button
+            type="button"
+            id="btn-pose-reset"
+            class="rapi-cta rapi-cta--secondary is-hidden"
+            title="Kembalikan pose & bingkai ke posisi asli"
+          >
+            <span class="rapi-cta__icon" aria-hidden="true">↺</span>
+            <span class="rapi-cta__label">Reset Pose</span>
+            <span class="rapi-cta__hint">Kembali ke posisi asli</span>
+          </button>
+        </div>
+
+        <div class="skin-tone-strip" id="skin-tone-strip" role="listbox" aria-label="Pilihan Tipe Skin Tone"></div>
+
+        <div class="skin-controls-grid">
+          <div class="skin-control">
+            <div class="skin-control__head">
+              <label class="skin-control__label" for="skin-smoothness">Kehalusan Kulit</label>
+              <span class="skin-control__val" id="skin-smoothness-val">0%</span>
+            </div>
+            <input type="range" id="skin-smoothness" class="skin-slider" min="0" max="100" step="1" value="0" />
+            <div class="skin-quick-pills" data-control="smoothness">
+              <button type="button" class="skin-pill is-active" data-val="0">Asli</button>
+              <button type="button" class="skin-pill" data-val="35">Halus</button>
+              <button type="button" class="skin-pill" data-val="65">Silky</button>
+              <button type="button" class="skin-pill" data-val="92">Studio</button>
+            </div>
+          </div>
+
+          <div class="skin-control">
+            <div class="skin-control__head">
+              <label class="skin-control__label" for="skin-lightness">Putih ↔ Gelap Kulit</label>
+              <span class="skin-control__val" id="skin-lightness-val">Alami (0)</span>
+            </div>
+            <input type="range" id="skin-lightness" class="skin-slider skin-slider--tone" min="-100" max="100" step="1" value="0" />
+            <div class="skin-quick-pills" data-control="lightness">
+              <button type="button" class="skin-pill" data-val="-55">Lebih Gelap</button>
+              <button type="button" class="skin-pill is-active" data-val="0">Alami</button>
+              <button type="button" class="skin-pill" data-val="42">Putih Cerah</button>
+              <button type="button" class="skin-pill" data-val="78">Porcelain</button>
+            </div>
+          </div>
+
+          <div class="skin-control">
+            <div class="skin-control__head">
+              <label class="skin-control__label" for="skin-evenness">Rona Merata (Evenness)</label>
+              <span class="skin-control__val" id="skin-evenness-val">0%</span>
+            </div>
+            <input type="range" id="skin-evenness" class="skin-slider" min="0" max="100" step="1" value="0" />
+            <div class="skin-quick-pills" data-control="evenness">
+              <button type="button" class="skin-pill is-active" data-val="0">Asli</button>
+              <button type="button" class="skin-pill" data-val="40">Alami</button>
+              <button type="button" class="skin-pill" data-val="75">Merata</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel Rapi: Waterpass (luruskan) + Auto Crop Tepi -->
+      <div class="rapi-panel is-hidden" id="rapi-panel" aria-label="Waterpass dan Auto Crop">
+        <div class="rapi-panel__top">
+          <div class="rapi-panel__badge">
+            <span class="rapi-panel__dot" aria-hidden="true"></span>
+            <span>Luruskan kemiringan &amp; rapikan tepi foto secara otomatis — cukup 1 klik, tanpa slider teknis</span>
+          </div>
+          <button type="button" id="btn-rapi-reset" class="chip-btn" title="Kembalikan foto ke posisi &amp; tepi asli">
+            ↺ Reset Rapi
+          </button>
+        </div>
+
+        <div class="rapi-cta-row">
+          <button type="button" id="btn-auto-waterpass" class="rapi-cta" title="Deteksi & perbaiki kemiringan foto otomatis">
+            <span class="rapi-cta__icon" aria-hidden="true">✦</span>
+            <span class="rapi-cta__label">Waterpass Otomatis</span>
+            <span class="rapi-cta__hint">Foto miring langsung lurus sendiri</span>
+          </button>
+          <button type="button" id="btn-auto-crop" class="rapi-cta rapi-cta--secondary" aria-pressed="false" title="Buang tepi polos / bingkai &amp; bar hitam otomatis">
+            <span class="rapi-cta__icon" aria-hidden="true">▣</span>
+            <span class="rapi-cta__label">Auto Crop Tepi</span>
+            <span class="rapi-cta__hint">Buang tepi &amp; bar kosong</span>
+          </button>
+        </div>
+
+        <div class="skin-control rapi-control">
+          <div class="skin-control__head">
+            <label class="skin-control__label" for="rapi-angle">Kemiringan Halus (opsional)</label>
+            <span class="skin-control__val" id="rapi-angle-val">0.0°</span>
+          </div>
+          <input type="range" id="rapi-angle" class="skin-slider" min="-15" max="15" step="0.1" value="0" />
+          <div class="skin-quick-pills" id="rapi-angle-pills" data-control="rapi-angle">
+            <button type="button" class="skin-pill" data-val="-5">-5°</button>
+            <button type="button" class="skin-pill is-active" data-val="0">0°</button>
+            <button type="button" class="skin-pill" data-val="5">+5°</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel Lensa: Blur Latar DSLR (Depth of Field / Bokeh) -->
+      <div class="rapi-panel is-hidden" id="lens-panel" aria-label="Lensa DSLR Blur Latar">
+        <div class="rapi-panel__top">
+          <div class="rapi-panel__badge">
+            <span class="rapi-panel__dot" aria-hidden="true"></span>
+            <span>Simulasi bukaan lensa DSLR — latar belakang kabur lembut, subjek di area fokus tetap tajam</span>
+          </div>
+          <button type="button" id="btn-lens-reset" class="chip-btn" title="Kembalikan efek lensa ke asli">
+            ↺ Reset Lensa
+          </button>
+        </div>
+
+        <div class="rapi-cta-row">
+          <button
+            type="button"
+            id="btn-lens-toggle"
+            class="rapi-cta"
+            aria-pressed="false"
+            title="Nyalakan atau matikan blur latar belakang ala lensa bukaan besar"
+          >
+            <span class="rapi-cta__icon" aria-hidden="true">◎</span>
+            <span class="rapi-cta__label">Blur Latar (Bokeh)</span>
+            <span class="rapi-cta__hint">Latar langsung kabur seperti lensa besar</span>
+          </button>
+          <button
+            type="button"
+            id="btn-lens-focus-subject"
+            class="rapi-cta rapi-cta--secondary"
+            title="Deteksi subjek (wajah/tangan) otomatis dan taruh titik fokus di sana"
+          >
+            <span class="rapi-cta__icon" aria-hidden="true">✦</span>
+            <span class="rapi-cta__label">Fokus ke Subjek</span>
+            <span class="rapi-cta__hint">Deteksi otomatis &amp; pusatkan fokus</span>
+          </button>
+        </div>
+
+        <div class="lens-ai">
+          <div class="lens-ai__head">
+            <span class="lens-ai__badge" aria-hidden="true">AI</span>
+            <span class="lens-ai__title">Pisah Subjek &amp; Kedalaman (On-device)</span>
+          </div>
+          <p class="lens-ai__desc">
+            Segmentasi subjek + estimasi kedalaman dijalankan di perangkat Anda.
+            Foto tidak dikirim ke server (model diunduh sekali dari CDN).
+          </p>
+          <button
+            type="button"
+            id="btn-lens-ai"
+            class="rapi-cta rapi-cta--secondary"
+            aria-pressed="false"
+            title="Analisa subjek dan kedalaman dengan AI, lalu blur latar jadi jauh lebih rapi (tepi rambut halus)"
+          >
+            <span class="rapi-cta__icon" aria-hidden="true">✨</span>
+            <span class="rapi-cta__label">Analisa AI (Subjek + Kedalaman)</span>
+            <span class="rapi-cta__hint">Proses lokal · tanpa kirim foto ke server</span>
+          </button>
+          <div class="lens-ai__toggles">
+            <button type="button" id="btn-lens-ai-subject" class="chip-btn" aria-pressed="false" title="Pakai mask subjek hasil AI">
+              Subjek AI
+            </button>
+            <button type="button" id="btn-lens-ai-depth" class="chip-btn" aria-pressed="false" title="Pakai gradasi kedalaman hasil AI">
+              Gradasi Kedalaman
+            </button>
+          </div>
+          <p class="lens-ai__status" id="lens-ai-status">AI belum dianalisa.</p>
+        </div>
+
+        <p class="lens-section-label">Panjang Fokus Lensa</p>
+        <div class="skin-tone-strip" id="lens-focal-strip" role="listbox" aria-label="Pilihan Panjang Fokus Lensa"></div>
+
+        <div class="skin-controls-grid">
+          <div class="skin-control">
+            <div class="skin-control__head">
+              <label class="skin-control__label" for="lens-strength">Kekuatan Blur (Bukaan)</label>
+              <span class="skin-control__val" id="lens-strength-val">55%</span>
+            </div>
+            <input type="range" id="lens-strength" class="skin-slider" min="0" max="100" step="1" value="55" />
+            <div class="skin-quick-pills" data-lens-control="strength">
+              <button type="button" class="skin-pill" data-val="25">Halus</button>
+              <button type="button" class="skin-pill is-active" data-val="55">Sedang</button>
+              <button type="button" class="skin-pill" data-val="80">Kuat</button>
+              <button type="button" class="skin-pill" data-val="100">Ekstrem</button>
+            </div>
+          </div>
+
+          <div class="skin-control">
+            <div class="skin-control__head">
+              <label class="skin-control__label" for="lens-depth">Luas Fokus (Depth of Field)</label>
+              <span class="skin-control__val" id="lens-depth-val">Sedang</span>
+            </div>
+            <input type="range" id="lens-depth" class="skin-slider" min="0" max="100" step="1" value="50" />
+            <div class="skin-quick-pills" data-lens-control="depth">
+              <button type="button" class="skin-pill" data-val="15">Dangkal</button>
+              <button type="button" class="skin-pill is-active" data-val="50">Sedang</button>
+              <button type="button" class="skin-pill" data-val="85">Dalam</button>
+            </div>
+          </div>
+
+          <div class="skin-control">
+            <div class="skin-control__head">
+              <label class="skin-control__label" for="lens-feather">Kelembutan Transisi</label>
+              <span class="skin-control__val" id="lens-feather-val">55%</span>
+            </div>
+            <input type="range" id="lens-feather" class="skin-slider" min="0" max="100" step="1" value="55" />
+            <div class="skin-quick-pills" data-lens-control="feather">
+              <button type="button" class="skin-pill" data-val="25">Tegas</button>
+              <button type="button" class="skin-pill is-active" data-val="55">Lembut</button>
+              <button type="button" class="skin-pill" data-val="85">Sangat Lembut</button>
+            </div>
+          </div>
+
+          <div class="skin-control">
+            <div class="skin-control__head">
+              <label class="skin-control__label" for="lens-bokeh">Cahaya Bokeh Bulat</label>
+              <span class="skin-control__val" id="lens-bokeh-val">35%</span>
+            </div>
+            <input type="range" id="lens-bokeh" class="skin-slider" min="0" max="100" step="1" value="35" />
+            <div class="skin-quick-pills" data-lens-control="bokeh">
+              <button type="button" class="skin-pill" data-val="0">Mati</button>
+              <button type="button" class="skin-pill is-active" data-val="35">Natural</button>
+              <button type="button" class="skin-pill" data-val="70">Glowing</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lens-focus-row">
+          <button type="button" id="btn-lens-focus-pick" class="chip-btn" aria-pressed="false" title="Aktif lalu klik pada foto untuk menentukan titik fokus">
+            🎯 Atur Titik Fokus
+          </button>
+          <span class="lens-focus-hint" id="lens-focus-hint">Titik fokus: tengah foto</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- JENDELA DRAG & DROP GLOBAL -->
+  <div class="drop-window is-hidden" id="drop-window" aria-hidden="true">
+    <div class="drop-window__panel">
+      <div class="drop-window__glow" aria-hidden="true"></div>
+      <div class="drop-window__icon material-symbols-outlined" aria-hidden="true">download</div>
+      <h2 class="drop-window__title">Lepaskan Foto di Sini</h2>
+      <p class="drop-window__desc">
+        Satu foto, banyak foto, atau seluruh folder — langsung mulai mengedit.
+      </p>
+      <div class="drop-window__formats" aria-hidden="true">
+        <span>JPG</span><span>PNG</span><span>WebP</span><span>HEIC</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL / SHEET SIMPAN & KIRIM -->
+  <div class="modal-backdrop is-hidden" id="export-modal" role="dialog" aria-modal="true" aria-labelledby="export-title">
+    <div class="export-sheet" id="export-sheet" tabindex="-1">
+      <div class="export-sheet__header">
+        <div>
+          <span class="export-sheet__eyebrow">EXPORT &amp; SHARE</span>
+          <h2 id="export-title" class="export-sheet__title">Simpan &amp; Kirim Karya</h2>
+        </div>
+        <button type="button" id="btn-export-close" class="btn btn--icon" aria-label="Tutup panel simpan">✕</button>
+      </div>
+
+      <div class="export-sheet__section">
+        <p class="section-label">1. Pilih Profil Kualitas (1-Klik)</p>
+        <div class="quality-grid" id="quality-grid">
+          <button type="button" class="quality-card is-active" data-quality="hd">
+            <span class="quality-card__badge">Default</span>
+            <strong class="quality-card__title">Original / HD</strong>
+            <span class="quality-card__meta">JPG 95% · Resolusi penuh untuk arsip, cetak &amp; Drive</span>
+          </button>
+          <button type="button" class="quality-card" data-quality="social">
+            <strong class="quality-card__title">Social Ready</strong>
+            <span class="quality-card__meta">JPG 88% · Maks. 2048px untuk IG, TikTok &amp; Status WA</span>
+          </button>
+          <button type="button" class="quality-card" data-quality="light">
+            <strong class="quality-card__title">Ringan</strong>
+            <span class="quality-card__meta">JPG 78% · Maks. 1280px untuk kirim cepat lewat chat</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="export-sheet__section">
+        <p class="section-label">2. Simpan atau Bagikan</p>
+        <div class="share-actions">
+          <button type="button" class="btn btn--primary" id="btn-web-share">
+            <span class="material-symbols-outlined" aria-hidden="true">ios_share</span>
+            <span>Bagikan ke Aplikasi</span>
+          </button>
+          <button type="button" class="btn btn--outline" id="btn-download-std">
+            <span class="material-symbols-outlined" aria-hidden="true">download</span>
+            <span>Download Standar</span>
+          </button>
+          <button type="button" class="btn btn--outline" id="btn-save-folder">
+            <span class="material-symbols-outlined" aria-hidden="true">create_new_folder</span>
+            <span>Simpan ke Folder</span>
+          </button>
+          <button type="button" class="btn btn--outline" id="btn-copy-clipboard">
+            <span class="material-symbols-outlined" aria-hidden="true">content_copy</span>
+            <span>Salin ke Clipboard</span>
+          </button>
+          <button type="button" class="btn btn--outline" id="btn-share-wa">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span>Buka WhatsApp Web</span>
+          </button>
+          <button type="button" class="btn btn--outline" id="btn-share-tg">
+            <span class="material-symbols-outlined" aria-hidden="true">send</span>
+            <span>Buka Telegram Web</span>
+          </button>
+        </div>
+        <p class="share-hint" id="share-hint"></p>
+      </div>
+
+      <div class="export-sheet__section is-hidden" id="export-batch-section">
+        <p class="section-label" id="export-batch-label">3. Ekspor Batch Galeri</p>
+        <div class="share-actions">
+          <button type="button" class="btn btn--primary" id="btn-export-batch-download">
+            Unduh Semua Foto
+          </button>
+          <button type="button" class="btn btn--outline" id="btn-export-batch-folder">
+            Simpan Semua ke Folder
+          </button>
+        </div>
+      </div>
+
+      <p class="export-status" id="export-status" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Toast feedback ringkas -->
+  <div class="toast is-hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js?v=19"></script>
+</body>
+</html>

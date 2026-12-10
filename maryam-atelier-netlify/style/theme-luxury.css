@@ -1,0 +1,69 @@
+/* ==========================================================================
+   Maryam Atelier — Theme (Terracotta & Cream · Instant Photo Aesthetic Studio)
+   Aturan Isolasi: Perubahan warna, tipografi & bayangan cukup di file ini.
+   Palet & rasio sudut diselaraskan dengan design system "stitch_ui".
+   ========================================================================== */
+
+:root {
+  /* Palet Light (Warm Cream) */
+  --bg-canvas: #FCF9F5;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #F6F3EF;
+  --bg-stage: #F0EDE9;
+  --border-hairline: rgba(138, 114, 108, 0.22);
+  --border-strong: rgba(138, 114, 108, 0.42);
+
+  --text-primary: #1C1C1A;
+  --text-secondary: #56423D;
+  --text-tertiary: #8A726C;
+  --text-on-accent: #FFFFFF;
+
+  --accent-gold: #882D15;
+  --accent-gold-hover: #A8442A;
+  --accent-gold-soft: rgba(136, 45, 21, 0.12);
+
+  --shadow-soft: 0 10px 30px rgba(60, 30, 20, 0.08);
+  --shadow-card: 0 4px 16px rgba(60, 30, 20, 0.06);
+
+  /* Ambient khas studio (background kanvas) */
+  --stage-glow-a: rgba(136, 45, 21, 0.10);
+  --stage-glow-b: rgba(68, 101, 87, 0.16);
+
+  /* Tipografi */
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Poppins", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  /* Micro-Interaction */
+  --transition-fast: 160ms cubic-bezier(0.2, 0, 0, 1);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+}
+
+[data-theme="dark"] {
+  /* Palet Dark: Soft Charcoal */
+  --bg-canvas: #131311;
+  --bg-elevated: #1C1C1A;
+  --bg-subtle: #20201E;
+  --bg-stage: #0E0E0C;
+  --border-hairline: rgba(221, 192, 185, 0.16);
+  --border-strong: rgba(221, 192, 185, 0.32);
+
+  --text-primary: #E5E2DE;
+  --text-secondary: #C9BAB5;
+  --text-tertiary: #A58B85;
+  --text-on-accent: #3A0D00;
+
+  --accent-gold: #FFB4A2;
+  --accent-gold-hover: #FFC7B8;
+  --accent-gold-soft: rgba(255, 180, 162, 0.16);
+
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.5);
+  --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.35);
+
+  /* Ambient khas studio (background kanvas) */
+  --stage-glow-a: rgba(255, 180, 162, 0.14);
+  --stage-glow-b: rgba(47, 79, 66, 0.4);
+}

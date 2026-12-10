@@ -1,0 +1,711 @@
+{
+  "version": "1.2.0",
+  "categories": {
+    "basic": {
+      "label": "Basic",
+      "chips": ["All", "Favorit", "iPhone", "Viral Clean", "Portrait/Silky", "Mirrorless", "Kontras", "Event"]
+    },
+    "creative": {
+      "label": "Creative",
+      "chips": ["All", "Favorit", "TikTok/IG", "Film", "B&W", "Event"]
+    },
+    "experiment": {
+      "label": "Experiment",
+      "chips": ["All", "Favorit", "Retro", "Neon/Glow", "Artistic"]
+    }
+  },
+  "presets": [
+    {
+      "id": "basic-iphone-clean",
+      "name": "iPhone Standard Clean",
+      "category": "basic",
+      "group": "iPhone",
+      "tags": ["All", "iPhone"],
+      "swatch": ["#EAD7C3", "#6B5E53"],
+      "lutFile": "./assets/luts/basic/iphone_standard_clean.cube",
+      "params": { "brightness": 1.01 }
+    },
+    {
+      "id": "basic-iphone-vivid",
+      "name": "iPhone Vivid",
+      "category": "basic",
+      "group": "iPhone",
+      "tags": ["All", "iPhone"],
+      "swatch": ["#F2C58E", "#4A5A6E"],
+      "lutFile": "./assets/luts/basic/iphone_vivid.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-iphone-amber",
+      "name": "iPhone Amber Undertone",
+      "category": "basic",
+      "group": "iPhone",
+      "tags": ["All", "iPhone"],
+      "swatch": ["#E8C49A", "#7A5230"],
+      "lutFile": "./assets/luts/basic/iphone_amber_undertone.cube",
+      "params": { "brightness": 1.02 }
+    },
+    {
+      "id": "basic-iphone-gold",
+      "name": "iPhone Gold Undertone",
+      "category": "basic",
+      "group": "iPhone",
+      "tags": ["All", "iPhone"],
+      "swatch": ["#F3D899", "#8E6F36"],
+      "lutFile": "./assets/luts/basic/iphone_gold_undertone.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-iphone-rose-gold",
+      "name": "iPhone Rose Gold",
+      "category": "basic",
+      "group": "iPhone",
+      "tags": ["All", "iPhone"],
+      "swatch": ["#ECC6C2", "#8E5E63"],
+      "lutFile": "./assets/luts/basic/iphone_rose_gold.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-tiktok-clean",
+      "name": "TikTok Clean Unfiltered",
+      "category": "basic",
+      "group": "Viral Clean",
+      "tags": ["All", "Viral Clean"],
+      "swatch": ["#F0ECE6", "#5E5A54"],
+      "lutFile": "./assets/luts/basic/tiktok_clean_unfiltered.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-silky-natural",
+      "name": "Silky Skin Natural",
+      "category": "basic",
+      "group": "Portrait/Silky",
+      "tags": ["All", "Portrait/Silky"],
+      "swatch": ["#F2D6CE", "#9E786E"],
+      "lutFile": "./assets/luts/basic/silky_skin_natural.cube",
+      "params": { "silkySkin": 0.45, "brightness": 1.02 }
+    },
+    {
+      "id": "basic-silky-bright",
+      "name": "Silky Skin Bright",
+      "category": "basic",
+      "group": "Portrait/Silky",
+      "tags": ["All", "Portrait/Silky"],
+      "swatch": ["#FCEAE3", "#B88F86"],
+      "lutFile": "./assets/luts/basic/silky_skin_bright.cube",
+      "params": { "silkySkin": 0.52 }
+    },
+    {
+      "id": "basic-sony-soft-skin",
+      "name": "Sony Portrait Soft Skin",
+      "category": "basic",
+      "group": "Portrait/Silky",
+      "tags": ["All", "Portrait/Silky", "Mirrorless"],
+      "swatch": ["#EED6C8", "#7A6358"],
+      "lutFile": "./assets/luts/basic/sony_portrait_soft_skin.cube",
+      "params": { "silkySkin": 0.35 }
+    },
+    {
+      "id": "basic-fuji-reala-ace",
+      "name": "Fujifilm Reala Ace",
+      "category": "basic",
+      "group": "Mirrorless",
+      "tags": ["All", "Mirrorless"],
+      "swatch": ["#D6DCD5", "#43534A"],
+      "lutFile": "./assets/luts/basic/fujifilm_reala_ace.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-high-contrast",
+      "name": "High Contrast Clean",
+      "category": "basic",
+      "group": "Kontras",
+      "tags": ["All", "Kontras"],
+      "swatch": ["#D8D5CF", "#1E1E22"],
+      "lutFile": "./assets/luts/basic/high_contrast_clean.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-low-contrast-airy",
+      "name": "Low Contrast Airy",
+      "category": "basic",
+      "group": "Kontras",
+      "tags": ["All", "Kontras"],
+      "swatch": ["#F5F2EC", "#A8A196"],
+      "lutFile": "./assets/luts/basic/low_contrast_airy.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-grad-campus",
+      "name": "Graduation Campus Crisp",
+      "category": "basic",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#E7DFD3", "#5A5247"],
+      "lutFile": "./assets/luts/basic/graduation_campus_crisp.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-grad-studio",
+      "name": "Graduation Studio Clean",
+      "category": "basic",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#EAE7E1", "#4A4844"],
+      "lutFile": "./assets/luts/basic/graduation_studio_clean.cube",
+      "params": { "silkySkin": 0.25 }
+    },
+    {
+      "id": "basic-family-silky",
+      "name": "Family Soft Silky Skin",
+      "category": "basic",
+      "group": "Event",
+      "tags": ["All", "Event", "Portrait/Silky"],
+      "swatch": ["#F2DFD3", "#8D7060"],
+      "lutFile": "./assets/luts/basic/family_soft_silky.cube",
+      "params": { "silkySkin": 0.4 }
+    },
+    {
+      "id": "basic-family-outdoor",
+      "name": "Family Outdoor Weekend",
+      "category": "basic",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#DCE5D5", "#56684E"],
+      "lutFile": "./assets/luts/basic/family_outdoor_weekend.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-iphone-cool",
+      "name": "iPhone Cool Crisp",
+      "category": "basic",
+      "group": "iPhone",
+      "tags": ["All", "iPhone"],
+      "swatch": ["#DCE8F2", "#4B6073"],
+      "lutFile": "./assets/luts/basic/iphone_cool_crisp.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-iphone-mocha",
+      "name": "iPhone Mocha Warm",
+      "category": "basic",
+      "group": "iPhone",
+      "tags": ["All", "iPhone", "Portrait/Silky"],
+      "swatch": ["#DFC7B4", "#6B4E3E"],
+      "lutFile": "./assets/luts/basic/iphone_mocha_warm.cube",
+      "params": { "silkySkin": 0.2 }
+    },
+    {
+      "id": "basic-viral-glass-skin",
+      "name": "Viral Glass Skin",
+      "category": "basic",
+      "group": "Viral Clean",
+      "tags": ["All", "Viral Clean", "Portrait/Silky"],
+      "swatch": ["#F9ECE8", "#B3938B"],
+      "lutFile": "./assets/luts/basic/viral_glass_skin.cube",
+      "params": { "silkySkin": 0.48, "brightness": 1.02 }
+    },
+    {
+      "id": "basic-viral-pastel",
+      "name": "Viral Pastel Clean",
+      "category": "basic",
+      "group": "Viral Clean",
+      "tags": ["All", "Viral Clean"],
+      "swatch": ["#F3EAEB", "#9A8D91"],
+      "lutFile": "./assets/luts/basic/viral_pastel_clean.cube",
+      "params": {}
+    },
+    {
+      "id": "basic-canon-portrait",
+      "name": "Canon Portrait Warm",
+      "category": "basic",
+      "group": "Mirrorless",
+      "tags": ["All", "Mirrorless", "Portrait/Silky"],
+      "swatch": ["#F0D4C6", "#875D4E"],
+      "lutFile": "./assets/luts/basic/canon_portrait_warm.cube",
+      "params": { "silkySkin": 0.3 }
+    },
+    {
+      "id": "basic-leica-natural",
+      "name": "Leica Natural Clarity",
+      "category": "basic",
+      "group": "Mirrorless",
+      "tags": ["All", "Mirrorless"],
+      "swatch": ["#D8DAD6", "#373B38"],
+      "lutFile": "./assets/luts/basic/leica_natural_clarity.cube",
+      "params": { "contrast": 1.03 }
+    },
+    {
+      "id": "basic-matte-soft",
+      "name": "Matte Soft Contrast",
+      "category": "basic",
+      "group": "Kontras",
+      "tags": ["All", "Kontras"],
+      "swatch": ["#E6E1DA", "#757069"],
+      "lutFile": "./assets/luts/basic/matte_soft_contrast.cube",
+      "params": { "fade": 0.05 }
+    },
+    {
+      "id": "basic-prewedding-daylight",
+      "name": "Pre-Wedding Daylight",
+      "category": "basic",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#F4ECE0", "#8A7A68"],
+      "lutFile": "./assets/luts/basic/prewedding_daylight.cube",
+      "params": { "silkySkin": 0.25 }
+    },
+
+    {
+      "id": "creative-tiktok-warm-glow",
+      "name": "TikTok Warm Glow",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG"],
+      "swatch": ["#F6D6B4", "#98633C"],
+      "lutFile": "./assets/luts/creative/tiktok_warm_glow.cube",
+      "params": { "halation": 0.2 }
+    },
+    {
+      "id": "creative-tiktok-sunkissed",
+      "name": "TikTok Sun-Kissed Golden",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG"],
+      "swatch": ["#F4C98A", "#9E5E2E"],
+      "lutFile": "./assets/luts/creative/tiktok_sun_kissed.cube",
+      "params": {}
+    },
+    {
+      "id": "creative-korean-cafe",
+      "name": "Korean Cafe Creamy",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG"],
+      "swatch": ["#F3E5D8", "#8D7563"],
+      "lutFile": "./assets/luts/creative/korean_cafe_creamy.cube",
+      "params": { "silkySkin": 0.2 }
+    },
+    {
+      "id": "creative-ig-clarendon",
+      "name": "IG Clarendon Style",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG"],
+      "swatch": ["#B8D8E8", "#2B465E"],
+      "lutFile": "./assets/luts/creative/ig_clarendon.cube",
+      "params": {}
+    },
+    {
+      "id": "creative-ig-lark",
+      "name": "IG Lark Natural",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG"],
+      "swatch": ["#DCE6E2", "#62736C"],
+      "lutFile": "./assets/luts/creative/ig_lark_natural.cube",
+      "params": {}
+    },
+    {
+      "id": "creative-kodak-portra-400",
+      "name": "Kodak Portra 400",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#E8D2BA", "#7C5840"],
+      "lutFile": "./assets/luts/creative/kodak_portra_400.cube",
+      "params": { "grain": 0.22 }
+    },
+    {
+      "id": "creative-fuji-classic-chrome",
+      "name": "Fujifilm Classic Chrome",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#C7CCD0", "#3D4952"],
+      "lutFile": "./assets/luts/creative/fujifilm_classic_chrome.cube",
+      "params": { "grain": 0.14 }
+    },
+    {
+      "id": "creative-fuji-nostalgic-neg",
+      "name": "Fujifilm Nostalgic Neg.",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#DFC2A4", "#6B4A38"],
+      "lutFile": "./assets/luts/creative/fujifilm_nostalgic_neg.cube",
+      "params": { "grain": 0.18 }
+    },
+    {
+      "id": "creative-analog-light-leak",
+      "name": "Analog Film + Light Leak",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#E8BA92", "#703B2C"],
+      "lutFile": "./assets/luts/creative/analog_film_light_leak.cube",
+      "params": { "grain": 0.25, "halation": 0.28 }
+    },
+    {
+      "id": "creative-ricoh-neg",
+      "name": "Ricoh GR Negative Film",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#C8D0CC", "#3A4440"],
+      "lutFile": "./assets/luts/creative/ricoh_gr_negative.cube",
+      "params": { "grain": 0.16 }
+    },
+    {
+      "id": "creative-ricoh-hdf",
+      "name": "Ricoh HDF Diffusion Glow",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#F2E4D4", "#827060"],
+      "lutFile": "./assets/luts/creative/ricoh_hdf_diffusion.cube",
+      "params": { "halation": 0.42 }
+    },
+    {
+      "id": "creative-sony-fl",
+      "name": "Sony FL Film Look",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#CCD3CE", "#424D48"],
+      "lutFile": "./assets/luts/creative/sony_fl_film_look.cube",
+      "params": { "grain": 0.12 }
+    },
+    {
+      "id": "creative-bw-tri-x",
+      "name": "B&W Kodak Tri-X 400",
+      "category": "creative",
+      "group": "B&W",
+      "tags": ["All", "B&W", "Film"],
+      "swatch": ["#D6D6D6", "#1F1F21"],
+      "lutFile": "./assets/luts/creative/bw_kodak_trix_400.cube",
+      "params": { "grain": 0.34 }
+    },
+    {
+      "id": "creative-bw-ilford-hp5",
+      "name": "B&W Ilford HP5 Plus",
+      "category": "creative",
+      "group": "B&W",
+      "tags": ["All", "B&W", "Film"],
+      "swatch": ["#C9C9C9", "#343436"],
+      "lutFile": "./assets/luts/creative/bw_ilford_hp5.cube",
+      "params": { "grain": 0.26 }
+    },
+    {
+      "id": "creative-bw-acros-100",
+      "name": "B&W Fujifilm Acros 100",
+      "category": "creative",
+      "group": "B&W",
+      "tags": ["All", "B&W", "Film"],
+      "swatch": ["#E2E2E2", "#141416"],
+      "lutFile": "./assets/luts/creative/bw_fuji_acros_100.cube",
+      "params": { "grain": 0.14 }
+    },
+    {
+      "id": "creative-wedding-ivory",
+      "name": "Wedding Romantic Ivory",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#F5EEE4", "#A48B6B"],
+      "lutFile": "./assets/luts/creative/wedding_romantic_ivory.cube",
+      "params": { "silkySkin": 0.3 }
+    },
+    {
+      "id": "creative-wedding-editorial",
+      "name": "Wedding Editorial Fine Art",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#F0EDE6", "#88847C"],
+      "lutFile": "./assets/luts/creative/wedding_editorial_fine_art.cube",
+      "params": { "silkySkin": 0.25 }
+    },
+    {
+      "id": "creative-wedding-golden",
+      "name": "Wedding Golden Hour",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#F4D39C", "#9C6D32"],
+      "lutFile": "./assets/luts/creative/wedding_golden_hour.cube",
+      "params": { "halation": 0.22 }
+    },
+    {
+      "id": "creative-wedding-bw",
+      "name": "Wedding Timeless B&W",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event", "B&W"],
+      "swatch": ["#E4DFD7", "#242220"],
+      "lutFile": "./assets/luts/creative/wedding_timeless_bw.cube",
+      "params": { "grain": 0.16 }
+    },
+    {
+      "id": "creative-grad-warm",
+      "name": "Graduation Warm Celebration",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#EED6B8", "#7C5B38"],
+      "lutFile": "./assets/luts/creative/graduation_warm_celebration.cube",
+      "params": {}
+    },
+    {
+      "id": "creative-family-warm",
+      "name": "Family Warm Bond",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#F0D8C2", "#866248"],
+      "lutFile": "./assets/luts/creative/family_warm_bond.cube",
+      "params": { "silkySkin": 0.25 }
+    },
+    {
+      "id": "creative-family-cozy",
+      "name": "Family Cozy Indoor / Cafe",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#E8CEB4", "#6C4E38"],
+      "lutFile": "./assets/luts/creative/family_cozy_indoor.cube",
+      "params": { "grain": 0.14 }
+    },
+    {
+      "id": "creative-ig-juno",
+      "name": "IG Juno Crisp",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG"],
+      "swatch": ["#B9D7E3", "#365066"],
+      "lutFile": "./assets/luts/creative/ig_juno_crisp.cube",
+      "params": {}
+    },
+    {
+      "id": "creative-ig-valencia",
+      "name": "IG Valencia Warm",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG"],
+      "swatch": ["#F2D19D", "#8F6438"],
+      "lutFile": "./assets/luts/creative/ig_valencia_warm.cube",
+      "params": {}
+    },
+    {
+      "id": "creative-tokyo-moody",
+      "name": "Tokyo Street Moody",
+      "category": "creative",
+      "group": "TikTok/IG",
+      "tags": ["All", "TikTok/IG", "Film"],
+      "swatch": ["#A4B5C4", "#24303D"],
+      "lutFile": "./assets/luts/creative/tokyo_street_moody.cube",
+      "params": { "grain": 0.16 }
+    },
+    {
+      "id": "creative-cinestill-800t",
+      "name": "CineStill 800T",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#8DBAD4", "#2B3F54"],
+      "lutFile": "./assets/luts/creative/cinestill_800t.cube",
+      "params": { "halation": 0.34, "grain": 0.2 }
+    },
+    {
+      "id": "creative-kodak-gold-200",
+      "name": "Kodak Gold 200",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#F3D08E", "#8A5D28"],
+      "lutFile": "./assets/luts/creative/kodak_gold_200.cube",
+      "params": { "grain": 0.22 }
+    },
+    {
+      "id": "creative-fuji-pro400h",
+      "name": "Fuji Pro 400H",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#D8E8E2", "#5D756D"],
+      "lutFile": "./assets/luts/creative/fujifilm_pro400h.cube",
+      "params": { "grain": 0.14 }
+    },
+    {
+      "id": "creative-polaroid-600",
+      "name": "Polaroid 600 Instant",
+      "category": "creative",
+      "group": "Film",
+      "tags": ["All", "Film"],
+      "swatch": ["#EADBC5", "#5F6B60"],
+      "lutFile": "./assets/luts/creative/polaroid_600_instant.cube",
+      "params": { "fade": 0.06, "grain": 0.18 }
+    },
+    {
+      "id": "creative-bw-cinematic-noir",
+      "name": "B&W Cinematic Noir",
+      "category": "creative",
+      "group": "B&W",
+      "tags": ["All", "B&W", "Film"],
+      "swatch": ["#BFBFBF", "#0F0F12"],
+      "lutFile": "./assets/luts/creative/bw_cinematic_noir.cube",
+      "params": { "grain": 0.28 }
+    },
+    {
+      "id": "creative-bw-warm-sepia",
+      "name": "B&W Warm Silver Sepia",
+      "category": "creative",
+      "group": "B&W",
+      "tags": ["All", "B&W", "Film"],
+      "swatch": ["#DDD0BE", "#4A3C2C"],
+      "lutFile": "./assets/luts/creative/bw_warm_silver_sepia.cube",
+      "params": { "grain": 0.18 }
+    },
+    {
+      "id": "creative-wedding-garden",
+      "name": "Wedding Garden Sage",
+      "category": "creative",
+      "group": "Event",
+      "tags": ["All", "Event"],
+      "swatch": ["#DFE5DA", "#5D6E59"],
+      "lutFile": "./assets/luts/creative/wedding_garden_sage.cube",
+      "params": { "silkySkin": 0.25 }
+    },
+
+    {
+      "id": "exp-ghosting-echo",
+      "name": "Ghosting / Motion Echo",
+      "category": "experiment",
+      "group": "Artistic",
+      "tags": ["All", "Artistic"],
+      "swatch": ["#C8C2DC", "#2E2844"],
+      "lutFile": "./assets/luts/experiment/ghosting_motion_echo.cube",
+      "params": { "ghosting": 0.72 }
+    },
+    {
+      "id": "exp-y2k-flash",
+      "name": "Y2K Digicam Flash",
+      "category": "experiment",
+      "group": "Retro",
+      "tags": ["All", "Retro"],
+      "swatch": ["#D4E2E8", "#3B4A58"],
+      "lutFile": "./assets/luts/experiment/y2k_digicam_flash.cube",
+      "params": { "grain": 0.28 }
+    },
+    {
+      "id": "exp-halation-neon",
+      "name": "Halation Neon Glow",
+      "category": "experiment",
+      "group": "Neon/Glow",
+      "tags": ["All", "Neon/Glow"],
+      "swatch": ["#E8836B", "#261E34"],
+      "lutFile": "./assets/luts/experiment/halation_neon_glow.cube",
+      "params": { "halation": 0.65, "ghosting": 0.22 }
+    },
+    {
+      "id": "exp-cyberpunk-neon",
+      "name": "Cyberpunk Neon",
+      "category": "experiment",
+      "group": "Neon/Glow",
+      "tags": ["All", "Neon/Glow"],
+      "swatch": ["#52E5E7", "#5C1B6E"],
+      "lutFile": "./assets/luts/experiment/cyberpunk_neon.cube",
+      "params": { "halation": 0.48 }
+    },
+    {
+      "id": "exp-retro-vhs",
+      "name": "Retro VHS Shift",
+      "category": "experiment",
+      "group": "Retro",
+      "tags": ["All", "Retro"],
+      "swatch": ["#D2B4C8", "#3A2C40"],
+      "lutFile": "./assets/luts/experiment/retro_vhs_shift.cube",
+      "params": { "ghosting": 0.35, "grain": 0.38 }
+    },
+    {
+      "id": "exp-duotone-sunset",
+      "name": "Duotone Sunset Pop",
+      "category": "experiment",
+      "group": "Artistic",
+      "tags": ["All", "Artistic"],
+      "swatch": ["#F0A868", "#5E2E4D"],
+      "lutFile": "./assets/luts/experiment/duotone_sunset_pop.cube",
+      "params": {}
+    },
+    {
+      "id": "exp-bleach-bypass",
+      "name": "Bleach Bypass Heavy Grain",
+      "category": "experiment",
+      "group": "Artistic",
+      "tags": ["All", "Artistic", "Retro"],
+      "swatch": ["#9EA3A8", "#222428"],
+      "lutFile": "./assets/luts/experiment/bleach_bypass_grain.cube",
+      "params": { "grain": 0.55 }
+    },
+    {
+      "id": "exp-lomo-cross",
+      "name": "Lomo Cross Process",
+      "category": "experiment",
+      "group": "Retro",
+      "tags": ["All", "Retro", "Artistic"],
+      "swatch": ["#D8C87A", "#265E58"],
+      "lutFile": "./assets/luts/experiment/lomo_cross_process.cube",
+      "params": { "grain": 0.24 }
+    },
+    {
+      "id": "exp-90s-disposable",
+      "name": "90s Disposable Cam",
+      "category": "experiment",
+      "group": "Retro",
+      "tags": ["All", "Retro"],
+      "swatch": ["#DFD39E", "#3B5944"],
+      "lutFile": "./assets/luts/experiment/disposable_90s_cam.cube",
+      "params": { "grain": 0.34, "fade": 0.05 }
+    },
+    {
+      "id": "exp-synthwave-magenta",
+      "name": "Synthwave Magenta Glow",
+      "category": "experiment",
+      "group": "Neon/Glow",
+      "tags": ["All", "Neon/Glow"],
+      "swatch": ["#F26BC4", "#361D5E"],
+      "lutFile": "./assets/luts/experiment/synthwave_magenta.cube",
+      "params": { "halation": 0.52 }
+    },
+    {
+      "id": "exp-dream-pastel",
+      "name": "Dreamy Pastel Bloom",
+      "category": "experiment",
+      "group": "Neon/Glow",
+      "tags": ["All", "Neon/Glow", "Artistic"],
+      "swatch": ["#F3D6EC", "#7C6799"],
+      "lutFile": "./assets/luts/experiment/dreamy_pastel_bloom.cube",
+      "params": { "halation": 0.45, "ghosting": 0.18 }
+    },
+    {
+      "id": "exp-duotone-emerald",
+      "name": "Duotone Emerald Gold",
+      "category": "experiment",
+      "group": "Artistic",
+      "tags": ["All", "Artistic"],
+      "swatch": ["#F5D17B", "#0D332E"],
+      "lutFile": "./assets/luts/experiment/duotone_emerald_gold.cube",
+      "params": {}
+    },
+    {
+      "id": "exp-infrared-rose",
+      "name": "Infrared Aerochrome Rose",
+      "category": "experiment",
+      "group": "Artistic",
+      "tags": ["All", "Artistic"],
+      "swatch": ["#E8759A", "#5C273A"],
+      "lutFile": "./assets/luts/experiment/infrared_aerochrome.cube",
+      "params": { "halation": 0.25 }
+    }
+  ]
+}

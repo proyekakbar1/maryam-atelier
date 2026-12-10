@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="foldH" x1="0%" y1="48%" x2="0%" y2="52%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#000000" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="foldV" x1="48%" y1="0%" x2="52%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="54%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#foldH)"/>
+  <rect width="1200" height="1200" fill="url(#foldV)"/>
+  <path d="M0 320 L1200 280 M0 880 L1200 910 M380 0 L410 1200" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="4"/>
+</svg>
